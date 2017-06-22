@@ -1,6 +1,7 @@
-**Outboarder Reascript Showroom**
+# **Outboarder Reascript Showroom**
 
 
-Item:
-Trim left at edit cursor move edit cursor left by 2sec then play
-[img]http://i.imgur.com/zBOHbvz.gif[/img]
+## Item:
+### Trim left at edit cursor move edit cursor left by 2sec then play![](http://imgur.com/a/iFw6V)
+
+
