@@ -21,13 +21,13 @@
 #
 * Cycle Forward / Backward Arm and Monitor state thru selected tracks
 * Cycle Forward / Backward Arm state thru selected tracks
-* Cycle Forward / Backward  FX state thru selected tracks
-* Cycle Forward / Backward  Monitor state thru selected tracks
-* Cycle Forward / Backward  Mute state thru selected tracks
-* Cycle Forward / Backward  Pan value thru selected tracks
-* Cycle Forward / Backward  Phase state thru selected tracks
-* Cycle Forward / Backward  Solo state thru selected tracks
-* Cycle Forward / Backward  Volume value thru selected tracks
+* Cycle Forward / Backward FX state thru selected tracks
+* Cycle Forward / Backward Monitor state thru selected tracks
+* Cycle Forward / Backward Mute state thru selected tracks
+* Cycle Forward / Backward Pan value thru selected tracks
+* Cycle Forward / Backward Phase state thru selected tracks
+* Cycle Forward / Backward Solo state thru selected tracks
+* Cycle Forward / Backward Volume value thru selected tracks
 #
 
 ***
