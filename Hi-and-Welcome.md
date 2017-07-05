@@ -37,5 +37,11 @@
 * UnFreeze Tracks Custom TCP layout and Item color
  ![Alt Text](http://imgur.com/ETiwYiU.gif)
 #
-
+* Create Stereo Send from selected tracks to track under mouse(increment send channel)
+* Create Mono Send from selected tracks to track under mouse(increment send channel)
+ ![Alt Text](http://imgur.com/Tk0DXlr.gif)
+* Create Stereo Send from track under mouse to selected tracks (increment send channel)
+* Create Mono Send from track under mouse to selected tracks (increment send channel)
+ ![Alt Text](http://imgur.com/FBPvJEq.gif)
+#
 ***
