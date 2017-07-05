@@ -31,5 +31,11 @@
 -
   ![Alt Text](http://i.imgur.com/J4qqfGD.gif)
 #
+* Freeze Tracks Custom Item color TCP-MCP layout
+* Freeze Tracks Custom TCP layout and Item color
+* UnFreeze Tracks Custom Item color TCP-MCP layout
+* UnFreeze Tracks Custom TCP layout and Item color
+ ![Alt Text](http://imgur.com/ETiwYiU.gif)
+#
 
 ***
